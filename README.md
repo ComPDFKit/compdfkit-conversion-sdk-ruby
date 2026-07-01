@@ -2,7 +2,7 @@
 
 As part of the KDAN ecosystem, ComPDF Conversion SDK brings PDF document conversion to your Ruby applications. Convert PDF files into editable Office documents, images, HTML, and more — ideal for server-side processing, web application backends, and automation tasks that need reliable PDF transformation with full layout preservation.
 
-> If you find this library helpful, please consider giving us a ⭐ **Star** on GitHub! Have feedback or questions? Join the conversation in our [Discussions](https://github.com/orgs/ComPDFKit/discussions).
+> If you find this library helpful, please consider giving us a ⭐ **Star** on GitHub! Have feedback or questions? Join the conversation in our [Discussions](https://github.com/ComPDFKit/compdfkit-conversion-sdk-ruby/discussions).
 
 **Supported Features**
 
